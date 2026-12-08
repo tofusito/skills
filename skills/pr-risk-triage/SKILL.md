@@ -5,7 +5,7 @@ description: Score the risk of a GitHub pull request from 0 to 100 (size, sensit
 
 # PR risk triage
 
-The same scoring as my PR triage bot (private for now), written as instructions so any
+The same scoring as the PR triage bot (https://github.com/tofusito/pr-triage-bot), written as instructions so any
 agent can apply it by hand with `gh` or the GitHub API.
 
 ## Gather the facts

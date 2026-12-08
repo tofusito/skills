@@ -1,0 +1,11 @@
+{
+  "name": "tofusito-skills",
+  "displayName": "tofusito skills",
+  "version": "0.2.0",
+  "description": "Agent skills I use every day: small-business checks, DevOps and homelab care, notes, mail, calendar and shopping.",
+  "author": { "name": "tofusito" },
+  "license": "MIT",
+  "repository": "https://github.com/tofusito/skills",
+  "skills": "./skills/",
+  "keywords": ["skills", "automation", "devops", "obsidian", "small-business"]
+}

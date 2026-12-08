@@ -1,0 +1,11 @@
+{
+  "name": "tofusito",
+  "owner": { "name": "tofusito", "url": "https://github.com/tofusito" },
+  "plugins": [
+    {
+      "name": "tofusito-skills",
+      "source": "./",
+      "description": "Agent skills I use every day: small-business checks, DevOps and homelab care, notes, mail, calendar and shopping."
+    }
+  ]
+}

@@ -17,7 +17,7 @@ specific, checkable rule set and says what it does **not** check.
 
 | Skill | What it does | Live demo |
 | --- | --- | --- |
-| [pr-risk-triage](skills/pr-risk-triage) | Scores a pull request 0-100 and decides if it is safe to approve without a human | [PR triage bot](https://github.com/tofusito/pr-triage-bot) |
+| [pr-risk-triage](skills/pr-risk-triage) | Scores a pull request 0-100 and decides if it is safe to approve without a human | PR triage bot (private for now) |
 | [dependency-security-sweep](skills/dependency-security-sweep) | Turns a pile of Dependabot PRs into one tested security update | |
 | [compose-k8s-security-review](skills/compose-k8s-security-review) | 22 fixed rules for Docker Compose and Kubernetes YAML, with a score and fixes | [YamlGuard](https://tofusito.github.io/yamlguard/) |
 | [docker-host-inspect](skills/docker-host-inspect) | Read-only health check of a Docker host: failing containers, disk, risky settings | |

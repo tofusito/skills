@@ -5,8 +5,7 @@ description: Review Docker Compose files and Kubernetes manifests for security a
 
 # Compose and Kubernetes security review
 
-A fixed rule set, so two reviews of the same file give the same answer. Same rules as the YamlGuard demo:
-https://tofusito.github.io/yamlguard/
+A fixed rule set, so two reviews of the same file give the same answer.
 
 ## Steps
 

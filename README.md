@@ -10,7 +10,7 @@ specific, checkable rule set and says what it does **not** check.
 
 | Skill | What it does | Live demo |
 | --- | --- | --- |
-| [spanish-invoice-check](skills/spanish-invoice-check) | Checks Spanish invoices before they go to the accountant: NIF/NIE/CIF, VAT maths, totals, duplicates, quarterly summary and CSV | [Invoice checker](https://tofusito.github.io/spanish-invoice-checker/) |
+| [spanish-invoice-check](skills/spanish-invoice-check) | Checks Spanish invoices before they go to the accountant: NIF/NIE/CIF, VAT maths, totals, duplicates, quarterly summary and CSV | |
 | [spanish-vacation-balance](skills/spanish-vacation-balance) | Paid holiday days left this year, prorated from the start date, checked against the legal floor, with a draft request for HR | |
 
 ## Code and DevOps
@@ -19,7 +19,7 @@ specific, checkable rule set and says what it does **not** check.
 | --- | --- | --- |
 | [pr-risk-triage](skills/pr-risk-triage) | Scores a pull request 0-100 and decides if it is safe to approve without a human | [PR triage bot](https://github.com/tofusito/pr-triage-bot) |
 | [dependency-security-sweep](skills/dependency-security-sweep) | Turns a pile of Dependabot PRs into one tested security update | |
-| [compose-k8s-security-review](skills/compose-k8s-security-review) | 22 fixed rules for Docker Compose and Kubernetes YAML, with a score and fixes | [YamlGuard](https://tofusito.github.io/yamlguard/) |
+| [compose-k8s-security-review](skills/compose-k8s-security-review) | 22 fixed rules for Docker Compose and Kubernetes YAML, with a score and fixes | |
 | [docker-host-inspect](skills/docker-host-inspect) | Read-only health check of a Docker host: failing containers, disk, risky settings | |
 | [compose-stack-change](skills/compose-stack-change) | Backup, edit, validate, redeploy one service and verify the real response | |
 | [agent-leftovers-cleanup](skills/agent-leftovers-cleanup) | Finds what agents left behind and quarantines it, with a manifest to undo | |

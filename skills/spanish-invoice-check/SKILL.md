@@ -49,5 +49,3 @@ The checks are deterministic. The model only reads the invoices; the script does
 - It does not check that a tax ID exists in the AEAT census, only that it is well formed.
 - Equivalence surcharge (*recargo de equivalencia*) and multi-currency invoices are not handled; flag them for review.
 - Invoices contain personal data. Keep them local and do not paste them into other services.
-
-Live demo of the same rules in the browser: https://tofusito.github.io/spanish-invoice-checker/
